@@ -17,3 +17,5 @@
 # https://youtu.be/kOcDnA0VclM (If/Else Explanation)
 
 # https://youtu.be/r5uMB5rCzCs (Nested If/Else Explanation)
+
+# https://youtu.be/18pFku7I32k (Compound Conditional Explanation)
