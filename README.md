@@ -19,3 +19,5 @@
 # https://youtu.be/r5uMB5rCzCs (Nested If/Else Explanation)
 
 # https://youtu.be/18pFku7I32k (Compound Conditional Explanation)
+
+# https://youtu.be/1ynQl7OwYsc (Abstraction Explanation)
