@@ -21,3 +21,5 @@
 # https://youtu.be/18pFku7I32k (Compound Conditional Explanation)
 
 # https://youtu.be/1ynQl7OwYsc (Abstraction Explanation)
+
+# https://youtu.be/AZ0za8hWiPs (Lists Explanation)
